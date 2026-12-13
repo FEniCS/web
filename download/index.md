@@ -6,24 +6,18 @@ permalink: /download/
 
 ## Getting started
 
-The latest stable release of FEniCSx is version {{ site.fenicsxversion }},
-which was released in {{ site.fenicsxversiondate }}. The easiest way to start using FEniCSx
-on MacOS and other systems is to install it using [conda](https://conda.io):
+The latest stable release is FEniCSx {{ site.fenicsxversion }} ({{ site.fenicsxversiondate }}).
+To install the DOLFINx Python interface on Linux, macOS or Windows, follow the
+[conda instructions](https://github.com/FEniCS/dolfinx#conda) or the
+[pip instructions (beta)](https://github.com/FEniCS/dolfinx#pip-beta) for your platform.
+The pip wheels currently omit PETSc.
 
-```shell
-conda create -n fenicsx-env
-conda activate fenicsx-env
-conda install -c conda-forge fenics-dolfinx mpich pyvista
-```
-
-The easiest way to install FEniCSx on Debian or Ubuntu Linux
-is via apt:
-
-```shell
-sudo add-apt-repository ppa:fenics-packages/fenics
-sudo apt update
-sudo apt install fenicsx
-```
+If you need PETSc, use conda on Linux or macOS, or run the
+[stable Docker image](https://github.com/FEniCS/dolfinx#docker-images).
+You can also install with apt from the
+[Debian repositories](https://github.com/FEniCS/dolfinx#debian-packages) or the
+[Ubuntu PPA](https://github.com/FEniCS/dolfinx#ubuntu-packages).
+On Windows, you can use the Ubuntu packages through WSL2.
 
 ## Other installation options
 
