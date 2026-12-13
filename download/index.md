@@ -14,13 +14,7 @@ conda create -n fenicsx-env -c conda-forge fenics-dolfinx mpich pyvista
 conda activate fenicsx-env
 ```
 
-On Windows, install the [Visual Studio 2022 Build Tools](https://aka.ms/vs/17/release/vs_BuildTools.exe)
-with the **Desktop development with C++** workload. Then run these commands in Anaconda Prompt:
-
-```shell
-conda create -n fenicsx-env -c conda-forge fenics-dolfinx pyvista pyamg
-conda activate fenicsx-env
-```
+On Windows, follow the [pip instructions](https://github.com/FEniCS/dolfinx#pip-beta) to install DOLFINx {{ site.dolfinxversion }}.
 
 For other installation options, see the [DOLFINx README](https://github.com/FEniCS/dolfinx#installation).
 
