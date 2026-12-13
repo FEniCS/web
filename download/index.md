@@ -16,6 +16,15 @@ conda activate fenicsx-env
 
 On Windows, follow the [pip instructions](https://github.com/FEniCS/dolfinx#pip-beta) to install DOLFINx {{ site.dolfinxversion }}.
 
+On Debian, install the distribution package with `sudo apt install fenicsx`.
+On Ubuntu, install from the [FEniCS PPA](https://launchpad.net/~fenics-packages/+archive/ubuntu/fenics):
+
+```shell
+sudo add-apt-repository ppa:fenics-packages/fenics
+sudo apt update
+sudo apt install fenicsx
+```
+
 For other installation options, see the [DOLFINx README](https://github.com/FEniCS/dolfinx#installation).
 
 ## Source code
