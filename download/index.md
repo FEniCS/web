@@ -22,7 +22,9 @@ conda create -n fenicsx-env -c conda-forge fenics-dolfinx pyvista pyamg
 conda activate fenicsx-env
 ```
 
-## Other installation options
+For other installation options, see the [DOLFINx README](https://github.com/FEniCS/dolfinx#installation).
+
+## Source code
 
 The source code of all the components of FEniCSx can be found [on GitHub](https://github.com/FEniCS/):
 
@@ -30,9 +32,6 @@ The source code of all the components of FEniCSx can be found [on GitHub](https:
 - [<i class="fa-brands fa-github"></i> Basix](https://github.com/FEniCS/basix)
 - [<i class="fa-brands fa-github"></i> FFCx](https://github.com/FEniCS/ffcx)
 - [<i class="fa-brands fa-github"></i> DOLFINx](https://github.com/FEniCS/dolfinx)
-
-Detailed instructions for installing FEniCSx from source, or using some binary distributions can be found
-[in the installation page of the DOLFINx docs](https://github.com/FEniCS/dolfinx#installation).
 
 ## FEniCSx vs legacy FEniCS
 
