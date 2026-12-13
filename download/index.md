@@ -14,7 +14,14 @@ conda create -n fenicsx-env -c conda-forge fenics-dolfinx mpich pyvista
 conda activate fenicsx-env
 ```
 
-On Windows, follow the [DOLFINx conda instructions](https://github.com/FEniCS/dolfinx#conda).
+On Windows, install the [Visual Studio Build Tools](https://visualstudio.microsoft.com/downloads/)
+with the **Desktop development with C++** workload so DOLFINx can compile forms.
+Then run these commands in Anaconda Prompt:
+
+```shell
+conda create -n fenicsx-env -c conda-forge fenics-dolfinx pyvista pyamg
+conda activate fenicsx-env
+```
 
 ## Other installation options
 
