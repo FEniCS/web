@@ -7,7 +7,7 @@ permalink: /download/
 ## Getting started
 
 The latest stable release is FEniCSx {{ site.fenicsxversion }} ({{ site.fenicsxversiondate }}).
-We recommend [conda](https://conda.io) for most users. On Linux or macOS, run:
+We recommend [conda](https://conda.io) for most users on Linux or macOS. Run:
 
 ```shell
 conda create -n fenicsx-env -c conda-forge fenics-dolfinx mpich pyvista
