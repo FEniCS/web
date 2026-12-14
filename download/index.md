@@ -6,18 +6,18 @@ permalink: /download/
 
 ## Getting started
 
-The latest stable release of FEniCSx is version {{ site.fenicsxversion }},
-which was released in {{ site.fenicsxversiondate }}. The easiest way to start using FEniCSx
-on MacOS and other systems is to install it using [conda](https://conda.io):
+The latest stable release is FEniCSx {{ site.fenicsxversion }} ({{ site.fenicsxversiondate }}).
+We recommend [conda](https://conda.io) for most users on Linux or macOS. Run:
 
 ```shell
-conda create -n fenicsx-env
+conda create -n fenicsx-env -c conda-forge fenics-dolfinx mpich pyvista
 conda activate fenicsx-env
-conda install -c conda-forge fenics-dolfinx mpich pyvista
 ```
 
-The easiest way to install FEniCSx on Debian or Ubuntu Linux
-is via apt:
+On Windows, follow the [pip instructions](https://github.com/FEniCS/dolfinx#pip-beta) to install DOLFINx {{ site.dolfinxversion }}.
+
+On Debian, install the distribution package with `sudo apt install fenicsx`.
+On Ubuntu, install from the [FEniCS PPA](https://launchpad.net/~fenics-packages/+archive/ubuntu/fenics):
 
 ```shell
 sudo add-apt-repository ppa:fenics-packages/fenics
@@ -25,7 +25,9 @@ sudo apt update
 sudo apt install fenicsx
 ```
 
-## Other installation options
+For other installation options, see the [DOLFINx README](https://github.com/FEniCS/dolfinx#installation).
+
+## Source code
 
 The source code of all the components of FEniCSx can be found [on GitHub](https://github.com/FEniCS/):
 
@@ -33,9 +35,6 @@ The source code of all the components of FEniCSx can be found [on GitHub](https:
 - [<i class="fa-brands fa-github"></i> Basix](https://github.com/FEniCS/basix)
 - [<i class="fa-brands fa-github"></i> FFCx](https://github.com/FEniCS/ffcx)
 - [<i class="fa-brands fa-github"></i> DOLFINx](https://github.com/FEniCS/dolfinx)
-
-Detailed instructions for installing FEniCSx from source, or using some binary distributions can be found
-[in the installation page of the DOLFINx docs](https://github.com/FEniCS/dolfinx#installation).
 
 ## FEniCSx vs legacy FEniCS
 
